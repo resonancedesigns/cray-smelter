@@ -1,0 +1,74 @@
+[
+  {
+    "SLoad": {
+      "dest": 0,
+      "val": 0.05
+    }
+  },
+  {
+    "SLoad": {
+      "dest": 1,
+      "val": 2
+    }
+  },
+  {
+    "VLoad": {
+      "dest": 0,
+      "addr": 0
+    }
+  },
+  {
+    "VLoad": {
+      "dest": 1,
+      "addr": 64
+    }
+  },
+  {
+    "VLoad": {
+      "dest": 2,
+      "addr": 128
+    }
+  },
+  {
+    "VSMul": {
+      "dest": 3,
+      "src1": 0,
+      "scalar_idx": 1
+    }
+  },
+  {
+    "VSub": {
+      "dest": 4,
+      "src1": 1,
+      "src2": 3
+    }
+  },
+  {
+    "VAdd": {
+      "dest": 5,
+      "src1": 4,
+      "src2": 2
+    }
+  },
+  {
+    "VSMul": {
+      "dest": 6,
+      "src1": 5,
+      "scalar_idx": 0
+    }
+  },
+  {
+    "VAdd": {
+      "dest": 7,
+      "src1": 0,
+      "src2": 6
+    }
+  },
+  {
+    "VStore": {
+      "src": 7,
+      "addr": 192
+    }
+  },
+  "Halt"
+]

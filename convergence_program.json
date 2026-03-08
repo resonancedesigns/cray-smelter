@@ -1,0 +1,35 @@
+[
+  {
+    "VLoad": {
+      "dest": 0,
+      "addr": 0
+    }
+  },
+  {
+    "VLoad": {
+      "dest": 1,
+      "addr": 64
+    }
+  },
+  {
+    "VAdd": {
+      "dest": 2,
+      "src1": 0,
+      "src2": 1
+    }
+  },
+  {
+    "VMul": {
+      "dest": 3,
+      "src1": 2,
+      "src2": 1
+    }
+  },
+  {
+    "VStore": {
+      "src": 3,
+      "addr": 128
+    }
+  },
+  "Halt"
+]
